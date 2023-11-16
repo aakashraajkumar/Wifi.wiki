@@ -78,6 +78,25 @@ f. Mark your observations on the difference between wpa2 personal and wpa2 enter
 The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
 
 ### WPA2-Personal
+![f1](https://github.com/aakashraajkumar/Wifi/assets/73184652/8ccdb22f-c575-4b00-bcec-58b20d5991fb)
+
+### WPA2-Enterprise
+![f2](https://github.com/aakashraajkumar/Wifi/assets/73184652/4433eeb3-43e0-4ac6-9702-b9b452852301)
+
+## Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+2q22q2  
+![ggogle earth](https://github.com/aakashraajkumar/Wifi/assets/73184652/56698fb5-a4ef-48b3-9c4f-0b7dea6a20c0)
+
+
+We are able to see the latitude and longitude location of the Access Point.
+
+We are also able to see the Channel in which the Access Point is broadcasting the beacons.
+
+We are able to see the AuthMode and MAC address of the Access Point.
+
+The KML file was imported to Google Earth and the location of the different access points were seen in the map.
+
+
 
 
 

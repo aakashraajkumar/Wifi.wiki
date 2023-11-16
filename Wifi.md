@@ -32,6 +32,54 @@ The below screenshot will give the information of 4 way handshake which has EAPO
 # Wi-Fi with WPA2 – Personal (As an outsider)
 c. After capturing the traffic as an outsider, with the available information, try to identify the Wi-Fi header details.
 
+### Beacon frame
+![beacon frame](https://github.com/aakashraajkumar/Wifi/assets/73184652/f5870965-0589-48d3-a4b5-0d01159c7704)
+
+### probe request 
+![probe request](https://github.com/aakashraajkumar/Wifi/assets/73184652/2ef0f8fc-66a9-48f7-9f13-87dc3e34d5dc)
+
+### probe response
+![probe response](https://github.com/aakashraajkumar/Wifi/assets/73184652/5d34d9a2-4f39-4fba-b704-6edde51b2ae3)
+
+### Acknowledgement
+![authentication 2](https://github.com/aakashraajkumar/Wifi/assets/73184652/1d7025c5-95f5-4a12-a119-e8acb06f9afa)
+
+### d.wifi with WPA3 - personal
+d. Analyse the difference between key exchanges in wpa2 and wpa3.
+
+Comparing with the WPA2 PCAP file, we could observe that instead of Beacon Frame, Probe Request, and Probe Response, in WPA3 there are Clear-to-Send, Request-to-Send, Acknowledgement, and Data involved in the 802.11 packets.
+
+### e. Wi-Fi with WPA2 – Enterprise
+a.Analyse the Wi-Fi header parameters for each of the traffic files captured.
+
+### Beacon Frame
+![enterprise wpa3](https://github.com/aakashraajkumar/Wifi/assets/73184652/a3d03e1f-8542-4dd0-b859-6da46cc396df)
+
+### Probe response
+![probe response wpa3](https://github.com/aakashraajkumar/Wifi/assets/73184652/27ab0bb0-a4a0-4764-8692-7f611c9b69f3)
+
+### Acknowledgement
+![acknowledgement](https://github.com/aakashraajkumar/Wifi/assets/73184652/d727a6b1-3a58-43b0-860a-9622a56a309c)
+
+### Authentication
+![authentication wpa3](https://github.com/aakashraajkumar/Wifi/assets/73184652/9747e0cf-9209-4da0-abd7-4423c10d28da)
+
+### Request identity
+![request identiry](https://github.com/aakashraajkumar/Wifi/assets/73184652/69ef2cf3-947d-4639-8d0b-5dc58a127878)
+
+### Response identity
+![response identity wpa3](https://github.com/aakashraajkumar/Wifi/assets/73184652/06533ef1-e74f-4fef-8003-883b8e30ade8)
+
+### 4-way handshake 
+![4way handshake wpa3](https://github.com/aakashraajkumar/Wifi/assets/73184652/3adeb1bc-5529-4f64-8d2a-5915cf728014)
+
+f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
+
+The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+### WPA2-Personal
+
+
 
 
 
